@@ -1,0 +1,21 @@
+uuid: 116b1a32-a50b-43f3-a96c-bb09004d680f
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_de_publicacion
+    - node.type.programa
+  module:
+    - datetime
+id: node.programa.field_fecha_de_publicacion
+field_name: field_fecha_de_publicacion
+entity_type: node
+bundle: programa
+label: 'Fecha fin'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

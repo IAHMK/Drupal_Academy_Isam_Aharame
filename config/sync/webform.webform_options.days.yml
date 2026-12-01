@@ -1,5 +1,5 @@
 uuid: 80accfc8-47cf-488e-90be-18216d52786b
-langcode: en
+langcode: es
 status: true
 dependencies:
   enforced:
@@ -9,7 +9,7 @@ _core:
   default_config_hash: YNrKbYrWWjeubUUM8AsQ19KnX7cU1elACR14CZJHmdg
 id: days
 label: Days
-category: 'Date and time'
+category: 'Fecha y hora'
 likert: false
 options: |
   Sunday: Sunday

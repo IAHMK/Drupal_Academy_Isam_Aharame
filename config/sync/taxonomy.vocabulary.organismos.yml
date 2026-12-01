@@ -1,0 +1,9 @@
+uuid: eb4be7cf-cad5-440e-8759-5d9c2a2ae2a6
+langcode: es
+status: true
+dependencies: {  }
+name: Organismos
+vid: organismos
+description: null
+weight: 0
+new_revision: false

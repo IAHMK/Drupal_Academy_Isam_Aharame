@@ -1,0 +1,31 @@
+uuid: 7eed60e2-a2a4-47d6-894b-10b0040923c7
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.evolucion.field_fecha
+    - field.field.paragraph.evolucion.field_valor
+    - paragraphs.paragraphs_type.evolucion
+  module:
+    - datetime
+id: paragraph.evolucion.default
+targetEntityType: paragraph
+bundle: evolucion
+mode: default
+content:
+  field_fecha:
+    type: datetime_default
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_valor:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

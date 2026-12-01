@@ -1,0 +1,10 @@
+uuid: fc22a60b-72c0-448d-aedc-d4d707d727ce
+langcode: es
+status: true
+dependencies: {  }
+id: evolucion
+label: Evolución
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }
