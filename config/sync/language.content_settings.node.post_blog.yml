@@ -1,0 +1,18 @@
+uuid: d220de72-507e-4c29-b6d5-f859b5aed4be
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.post_blog
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: node.post_blog
+target_entity_type_id: node
+target_bundle: post_blog
+default_langcode: site_default
+language_alterable: false

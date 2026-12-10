@@ -1,0 +1,78 @@
+uuid: 46006a15-fa10-4a4d-b4be-b26e1ce9f753
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.programa.field_body
+    - field.field.node.programa.field_estado
+    - field.field.node.programa.field_evolucion
+    - field.field.node.programa.field_fecha_de_publicacion
+    - field.field.node.programa.field_proyecto_al_que_pertenece
+    - field.field.node.programa.field_rango_de_fechas
+    - node.type.programa
+  module:
+    - datetime
+    - datetime_range
+    - entity_reference_revisions
+    - text
+    - user
+id: node.programa.default
+targetEntityType: node
+bundle: programa
+mode: default
+content:
+  field_body:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_estado:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_evolucion:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_fecha_de_publicacion:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_proyecto_al_que_pertenece:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_rango_de_fechas:
+    type: daterange_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+      from_to: both
+      separator: '-'
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  langcode: true
+  links: true

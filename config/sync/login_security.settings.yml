@@ -1,5 +1,6 @@
 _core:
   default_config_hash: xXWvqA-mLme5e-gh8GoK7HRINxd1ymvCnbrMMn6gamc
+langcode: es
 track_time: 60
 user_wrong_count: 5
 host_wrong_count: 3

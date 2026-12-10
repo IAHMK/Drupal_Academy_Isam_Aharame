@@ -1,0 +1,24 @@
+uuid: 216d38b9-3e3e-42d2-93f2-92dc85e128b5
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body
+    - node.type.programa
+  module:
+    - text
+id: node.programa.field_body
+field_name: field_body
+entity_type: node
+bundle: programa
+label: Descripción
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

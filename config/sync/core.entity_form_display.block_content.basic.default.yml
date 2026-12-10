@@ -1,5 +1,5 @@
 uuid: 58bd7861-1c61-47e3-9622-3c2d3681243b
-langcode: en
+langcode: es
 status: true
 dependencies:
   config:
@@ -29,5 +29,12 @@ content:
     settings:
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
     third_party_settings: {  }
 hidden: {  }

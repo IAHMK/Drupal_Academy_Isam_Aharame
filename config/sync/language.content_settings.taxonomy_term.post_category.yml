@@ -1,0 +1,18 @@
+uuid: ca2c8b0e-0097-4550-b8ac-6c44601122a5
+langcode: es
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.post_category
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.post_category
+target_entity_type_id: taxonomy_term
+target_bundle: post_category
+default_langcode: site_default
+language_alterable: false

@@ -1,5 +1,5 @@
 uuid: 62d889ee-b5c9-4424-b697-75f17807826e
-langcode: en
+langcode: es
 status: true
 dependencies:
   enforced:
@@ -9,6 +9,6 @@ _core:
   default_config_hash: Mb_L3vE-0IBZH5s2rjpk2LNn0QHClQP9AARQdCmVLt4
 id: translations
 label: Translations
-category: Language
+category: Idioma
 likert: false
 options: ''

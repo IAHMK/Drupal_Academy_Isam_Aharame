@@ -1,0 +1,9 @@
+uuid: bdb3a4fa-7556-4592-8f2b-d0579622ddfc
+langcode: es
+status: true
+dependencies: {  }
+name: 'Estados de programa'
+vid: estados_de_programa
+description: null
+weight: 0
+new_revision: false

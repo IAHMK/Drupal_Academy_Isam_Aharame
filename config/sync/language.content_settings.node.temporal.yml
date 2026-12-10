@@ -1,0 +1,11 @@
+uuid: fa3b2032-d47e-4630-b47e-a37acd82f088
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.temporal
+id: node.temporal
+target_entity_type_id: node
+target_bundle: temporal
+default_langcode: site_default
+language_alterable: false

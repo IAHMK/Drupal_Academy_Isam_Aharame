@@ -1,5 +1,5 @@
 uuid: 12224c0f-27af-490c-9143-6a64900fb191
-langcode: en
+langcode: es
 status: true
 dependencies:
   config:
@@ -10,7 +10,7 @@ dependencies:
 _core:
   default_config_hash: Tus1ZTNXKIOnrennR1hnTbc7wUPBXHTUm5UdCpEhJSk
 id: anonymous
-label: 'Anonymous user'
+label: 'Usuario anónimo'
 weight: 0
 is_admin: false
 permissions:

@@ -1,0 +1,11 @@
+uuid: 3df8f905-62a3-4788-b71f-6155365b7c33
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.programa
+id: node.programa
+target_entity_type_id: node
+target_bundle: programa
+default_langcode: site_default
+language_alterable: false

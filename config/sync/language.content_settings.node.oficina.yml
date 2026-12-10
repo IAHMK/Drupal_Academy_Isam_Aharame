@@ -1,0 +1,18 @@
+uuid: 9b40f659-1b7f-4575-ba0c-d768c7264547
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.oficina
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: node.oficina
+target_entity_type_id: node
+target_bundle: oficina
+default_langcode: site_default
+language_alterable: false

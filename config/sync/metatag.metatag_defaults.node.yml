@@ -1,11 +1,11 @@
 uuid: 515aad82-dcb9-4999-95ae-27236dacfd29
-langcode: en
+langcode: es
 status: true
 dependencies: {  }
 _core:
   default_config_hash: rpwvgyEURXLz_JjgMCrkS1rUv-0k3L79BpO-ReN7fDI
 id: node
-label: Content
+label: Contenido
 tags:
   title: '[node:title] | [site:name]'
   description: '[node:summary]'
