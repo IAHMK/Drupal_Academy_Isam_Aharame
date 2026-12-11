@@ -1,0 +1,18 @@
+uuid: 89c68b2d-c290-4f1c-b2fb-35e9fb8f1e90
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Programa
+type: programa
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

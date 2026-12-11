@@ -1,5 +1,5 @@
 uuid: 0ead14ed-d584-452a-8f32-196a983de9c2
-langcode: en
+langcode: es
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: RKkc6tf1VudvYiOtwPCf3Tp_EoA6fov6BFC34D7gMoQ
 id: size
-label: Size
+label: Tamaño
 category: General
 likert: false
 options: |

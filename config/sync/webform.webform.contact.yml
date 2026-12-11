@@ -1,5 +1,5 @@
 uuid: 40084f8d-04e1-43a4-a32a-0479e1c9a9b6
-langcode: en
+langcode: es
 status: open
 dependencies:
   enforced:
@@ -14,7 +14,7 @@ uid: null
 template: false
 archive: false
 id: contact
-title: Contact
+title: Contacto
 description: 'Basic email contact webform.'
 categories: {  }
 elements: |-
@@ -149,7 +149,7 @@ settings:
   confirmation_type: url_message
   confirmation_url: '<front>'
   confirmation_title: ''
-  confirmation_message: 'Your message has been sent.'
+  confirmation_message: 'Su mensaje ha sido enviado.'
   confirmation_attributes: {  }
   confirmation_back: true
   confirmation_back_label: ''

@@ -1,0 +1,23 @@
+uuid: 91a9b72d-eb02-43c3-b174-36905ec5c84f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.proyecto
+  module:
+    - node
+id: proyectos_por_id
+label: 'Proyectos por ID'
+type: 'canonical_entities:node'
+pattern: '/proyecto/[node:nid]'
+selection_criteria:
+  b2b19c56-4e0c-498b-868f-30506758b1bc:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      proyecto: proyecto
+selection_logic: and
+weight: -5
+relationships: {  }

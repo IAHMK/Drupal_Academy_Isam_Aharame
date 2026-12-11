@@ -1,0 +1,21 @@
+uuid: 588d37b3-6be1-4627-90c7-ef4873daf823
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_dni
+field_name: field_dni
+entity_type: user
+type: string
+settings:
+  max_length: 11
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

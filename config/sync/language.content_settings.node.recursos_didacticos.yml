@@ -1,0 +1,18 @@
+uuid: c9995ffb-24bb-4af4-90f3-499d180aee42
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.recursos_didacticos
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: node.recursos_didacticos
+target_entity_type_id: node
+target_bundle: recursos_didacticos
+default_langcode: site_default
+language_alterable: false

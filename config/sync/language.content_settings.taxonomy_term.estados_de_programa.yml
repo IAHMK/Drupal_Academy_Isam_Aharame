@@ -1,0 +1,11 @@
+uuid: 30e22bc8-cb52-4909-b587-169c7d3b5207
+langcode: es
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.estados_de_programa
+id: taxonomy_term.estados_de_programa
+target_entity_type_id: taxonomy_term
+target_bundle: estados_de_programa
+default_langcode: site_default
+language_alterable: false
